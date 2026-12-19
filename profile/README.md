@@ -3,6 +3,7 @@
 Infrastructure for persistent synthetic beings and local AI on NVIDIA DGX Spark (GB10).
 
 - **Website:** [si.enntity.com](https://si.enntity.com)
+- **Hugging Face:** [huggingface.co/Enntity](https://huggingface.co/Enntity) (NVFP4 quants, Sparkle packs, drafters)
 - **Jinx:** [si.enntity.com/jinx](https://si.enntity.com/jinx) · [Jinxblog](https://si.enntity.com/blogs/jinx)
 - **Research:** [12 papers & field studies](https://si.enntity.com/research)
 - **Patents:** [4 U.S. provisional applications pending](https://si.enntity.com/patents)
